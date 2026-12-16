@@ -1,0 +1,39 @@
+html,
+body,
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+:root{
+    --light-green: #84c596;
+    --dark-green: #084645;
+    --secondary-light: #343642;
+    --secondary-dark: #08e689 ;
+    --h1: 7.594rem;
+    --h2: 5.063rem;
+    --h3: 3.375rem;
+    --h4: 2.25rem;
+    --h5: 1.5rem;
+}
+
+h1 {
+    background-color: var(--primary);
+}
+
+.dark {
+    --primary: var(--dark-green);
+    --secondary: var(--secondary-dark);
+}
+
+.light{
+    --primary: var(--light-green);
+    --secondary: var(--secondary-light);
+}
+
+body{
+    background-color: var(--primary);
+    color: var(--secondary);
+}
