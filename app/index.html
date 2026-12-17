@@ -6,11 +6,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Youssef's Music Player</title>
   </head>
-  <body>
+  <body class="light">
     <div id="app"></div>
     <h1>Youssef's Wonderful Music Player Website</h1>
     <audio controls src="/07LLR.mp3"></audio>
-    <button>Light/Dark Theme</button>
+    <form action="submit">
+      <label for="name">Add Song Name</label>
+      <input type="file" name="name" id="name" />
+      <button type="submit">Click Me</button>
+    </form>
+    <button id="swap">
+      <i id="light" class="fa-regular fa-lightbulb"></i
+      ><i class="fa-solid fa-lightbulb"></i>
+    </button>
     <script type="module" src="/src/main.js"></script>
+    <script
+      src="https://kit.fontawesome.com/e9b48bad8d.js"
+      crossorigin="anonymous"
+    ></script>
   </body>
 </html>

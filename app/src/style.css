@@ -23,7 +23,7 @@ h1 {
     background-color: var(--primary);
 }
 
-.dark {
+.dark{
     --primary: var(--dark-green);
     --secondary: var(--secondary-dark);
 }
