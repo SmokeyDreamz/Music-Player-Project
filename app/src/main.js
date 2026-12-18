@@ -9,6 +9,16 @@ function swap() {
     document.querySelector("body").classList.remove("dark");
     document.querySelector("body").classList.add("light");
   }
+  const button = document.getElementById("swap");
+  const light = document.getElementById("light");
+  const dark = document.getElementById("dark");
+  if (
+    !!(light.compareDocumentPosition(dark) & Node.DOCUMENT_POSITION_FOLLOWING)
+  ) {
+    button.insertBefore(dark, light);
+  } else {
+    button.insertBefore(light, dark);
+  }
 }
 document.querySelector("#swap").addEventListener("click", swap);
 
